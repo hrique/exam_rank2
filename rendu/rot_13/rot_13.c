@@ -38,7 +38,7 @@ int	main(int argc, char **argv)
 	{
 		if (argv[1][i] >= 'a' && argv[1][i] <= 'z')
 		{
-			if (argv[1][i] + 13 > 122)
+			if (argv[1][i] >= 'n')
 				argv[1][i] -= 13;
 			else
 				argv[1][i] += 13;
@@ -46,7 +46,7 @@ int	main(int argc, char **argv)
 		}
 		else if (argv[1][i] >= 'A' && argv[1][i] <= 'Z')
 		{
-			if (argv[1][i] + 13 > 90)
+			if (argv[1][i] >= 'N')
 				argv[1][i] -= 13;
 			else
 				argv[1][i] += 13;
